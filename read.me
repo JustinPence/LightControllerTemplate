@@ -1,0 +1,21 @@
+# Light Controller Template
+
+This project is a lightweight web-based controller UI for managing Raspberry Pi-driven displays over HTTP. It allows users to upload, preview, and control synchronized media playback across multiple display devices.
+
+## Features
+- Upload and manage image/video files
+- Categorize uploads as Indoor or Outdoor
+- Play and stop media simultaneously across multiple displays
+- Mobile-friendly, fast-loading UI built with pure HTML, CSS, and JavaScript
+- Backend powered by PHP with no external dependencies
+
+## Setup
+1. Clone this repository to your Raspberry Pi.
+2. Place the files under `/var/www/html/controller/` on a Raspberry Pi running Apache + PHP.
+3. Replace the example IPs in `index.php` with your display device IPs.
+4. Ensure helper scripts `/usr/local/bin/http-parallel-play.sh` and `/usr/local/bin/http-parallel-stop.sh` are available and executable.
+
+## Notes
+- Designed for local network environments.
+- Tested on Raspberry Pi OS with Apache2.
+- No external frameworks such as Bootstrap are used.
